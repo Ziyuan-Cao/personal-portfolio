@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:12:07.906Z",
+  "generatedAt": "2026-11-30T02:45:43.865Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -278,10 +278,10 @@
   ],
   "collection": {
     "attempted": 15,
-    "succeeded": 11,
-    "failed": 4,
-    "found": 172,
-    "inserted": 172,
+    "succeeded": 10,
+    "failed": 5,
+    "found": 159,
+    "inserted": 159,
     "failures": [
       {
         "url": "https://blog.siggraph.org/feed",
@@ -302,6 +302,11 @@
         "url": "https://blog.iclr.cc/feed",
         "name": "ICLR",
         "error": "HTTP 403"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2026/News",
+        "name": "CVPR",
+        "error": "This operation was aborted"
       }
     ]
   }
