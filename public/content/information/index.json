@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:45:43.865Z",
+  "generatedAt": "2026-12-01T09:58:10.820Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -63,7 +63,9 @@
     }
   ],
   "items": [
-    "items/54ca85404f1b8c62a74129475c7e8db004f72432b9f225e283aa07af45525315/item.json",
+    "items/4867cfddb6e09d76938110cf083fd385bacb9be3ac709867c7eba32d740e6f38/item.json",
+    "items/97a3f3b07d3c4e3dee7f6d025aecbdf276c4505cce37d52116f73939b58225b3/item.json",
+    "items/486bfda473b33abc3bf2aba83cb8345ae2d6938353e85acf29ecc4aad76b7356/item.json",
     "items/e42bee270527a927aa979f84276cb97594590eec21dadfdb1c9607906c636db7/item.json",
     "items/4b7c18d6e8e5ce951df7a169b8a5af3507f3bbe6028faf2a3f2ae64702ab7822/item.json",
     "items/88ed7cc1dd8a53f585bd41291cc09604566397516d4a1b186fa522c8a395c7ae/item.json",
@@ -122,7 +124,6 @@
     "items/b2e09ff393f947076f4cadff6b23d6d666fdacd6cf03c8894026b365e096449d/item.json",
     "items/e9398968097185fc54bf4e807dc5c9b6632488caedfd6e5d4d66de9d88c34298/item.json",
     "items/e4ee00c816151ea3caf269e8d21d3c6e9fb971d97ab19e26c007593cac9bf963/item.json",
-    "items/ea2e1defcc8203b983b631302bd0806f70bdf0f070c31b2b302962f4746ccf54/item.json",
     "items/f37a42d06fbf04fc74358f31733b4fb08a1dd7873cbc2e0dacae8bc3a22965f0/item.json",
     "items/c2e2ef119ab05064eaa39c037845a31325d8d8d16f369933570af5be84e555f1/item.json",
     "items/6d8c6c6b03a76c97d91529c4761be1f59d77a16c9e79b7f645456d27c84adf69/item.json",
@@ -137,7 +138,6 @@
     "items/e65be44dffaa3c525bef728052e46ef3304b6563d447f123555ad70920ea6054/item.json",
     "items/886613f276b7fb3f512d3726a9359548ddfe303c22f941ef73a18294a3f00d75/item.json",
     "items/ba11c07821c7e884a36bc96aed037c1fd039c02ff9e5b6123642fc669f64e7fb/item.json",
-    "items/c5da4584a2f17a7d941ee601aedad0ceb899f0a496cf97eee04d2607bc201aa0/item.json",
     "items/6dc3bd09a412e06159b42050741f105a2a27610bd7fc12adc6b739bafaf9f98a/item.json",
     "items/f00f6252ba281f9041d0df7f68b332b72e05b3b54d7360e58344d948e3e3c8ef/item.json",
     "items/014cd85c88007063a68bde73f87489ec91872ad8736265384d5339665e2195b7/item.json",
@@ -278,36 +278,10 @@
   ],
   "collection": {
     "attempted": 15,
-    "succeeded": 10,
-    "failed": 5,
-    "found": 159,
-    "inserted": 159,
-    "failures": [
-      {
-        "url": "https://blog.siggraph.org/feed",
-        "name": "ACM SIGGRAPH",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.neurips.cc/feed",
-        "name": "NeurIPS",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.icml.cc/feed",
-        "name": "ICML",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.iclr.cc/feed",
-        "name": "ICLR",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://cvpr.thecvf.com/Conferences/2026/News",
-        "name": "CVPR",
-        "error": "This operation was aborted"
-      }
-    ]
+    "succeeded": 15,
+    "failed": 0,
+    "found": 212,
+    "inserted": 212,
+    "failures": []
   }
 }
