@@ -1,0 +1,14 @@
+{
+  "id": "37f9775f-0f84-41a3-859c-abf3ada0233a",
+  "uid": "03df63ce6a922f7cb16eb8bb348f3ea7c9489882111a9269394f577dd9dc5023",
+  "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available",
+  "canonicalUrl": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available",
+  "sourceUrl": "https://devblogs.microsoft.com/directx/feed",
+  "sourceName": "DirectX",
+  "title": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available",
+  "subtitle": "Today we’re releasing DirectStorage 1.4 and the Game Asset Conditioning Library (GACL) 1.2. Both previewed earlier this year, in March and June, adding Zstd as a compression option for game assets on Windows. Thank you to everyone who tried the previews and told us what worked and what didn’t. With this release, both move out […] The post DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available appeared first on DirectX Developer Blog.",
+  "imageUrl": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2026/11/directstorage-1-4-gacl-zstd-pipeline.webp",
+  "publishedAt": "2026-12-01T17:04:01.000Z",
+  "firstSeenAt": "2026-12-02T16:50:46.284Z",
+  "lastSeenAt": "2026-12-02T16:50:46.284Z"
+}
