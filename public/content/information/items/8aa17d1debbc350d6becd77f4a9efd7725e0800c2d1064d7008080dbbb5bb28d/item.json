@@ -1,0 +1,14 @@
+{
+  "id": "44c007a1-63c5-4ef8-b5a0-520c4d051859",
+  "uid": "8aa17d1debbc350d6becd77f4a9efd7725e0800c2d1064d7008080dbbb5bb28d",
+  "url": "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications",
+  "canonicalUrl": "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications",
+  "sourceUrl": "https://devblogs.microsoft.com/directx/feed",
+  "sourceName": "DirectX",
+  "title": "WARP is now redistributable with your Windows applications",
+  "subtitle": "You asked for a way to ship WARP with your applications. We heard your feedback, and today we’re announcing WARP 1.0.23, the first release licensed for redistribution with end-user Windows applications. Available through the Microsoft.Direct3D.WARP NuGet package, this release lets you deliver WARP’s latest features and fixes with your application, rather than relying only on […] The post WARP is now redistributable with your Windows applications appeared first on DirectX Developer Blog.",
+  "imageUrl": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2017/01/XII_BLACK_1kx1k.jpg",
+  "publishedAt": "2026-12-02T18:00:35.000Z",
+  "firstSeenAt": "2026-12-03T21:01:02.959Z",
+  "lastSeenAt": "2026-12-03T21:01:02.959Z"
+}

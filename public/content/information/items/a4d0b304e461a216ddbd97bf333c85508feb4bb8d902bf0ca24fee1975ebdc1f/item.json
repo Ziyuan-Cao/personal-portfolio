@@ -1,0 +1,14 @@
+{
+  "id": "1bc444bd-3493-4215-8f9f-f4b1bc22af2e",
+  "uid": "a4d0b304e461a216ddbd97bf333c85508feb4bb8d902bf0ca24fee1975ebdc1f",
+  "url": "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10",
+  "canonicalUrl": "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10",
+  "sourceUrl": "https://devblogs.microsoft.com/directx/feed",
+  "sourceName": "DirectX",
+  "title": "LinAlg Matrix and Shader Model 6.10 are now generally available with Agility SDK 1.621",
+  "subtitle": "As promised in our last release blog in October: today, we’re pleased to announce Agility SDK 1.621 along with DXC 1.10.2611, bringing Shader Model 6.10 to retail. Shader Model 6.10 includes LinAlg Matrix, which gives developers a common HLSL API across GPU vendors for hardware-accelerated matrix operations in neural rendering, machine learning, and image processing. […] The post LinAlg Matrix and Shader Model 6.10 are now generally available with Agility SDK 1.621 appeared first on DirectX Developer Blog.",
+  "imageUrl": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2017/01/XII_BLACK_1kx1k.jpg",
+  "publishedAt": "2026-12-02T18:05:27.000Z",
+  "firstSeenAt": "2026-12-03T21:01:02.959Z",
+  "lastSeenAt": "2026-12-03T21:01:02.959Z"
+}
