@@ -1,0 +1,14 @@
+{
+  "id": "2ab15343-bc01-44ca-a740-b549de5a4592",
+  "uid": "f397a79e25b48964fa47c059f52dbfe2737cb5a7bc2b5ec5434e901d5deafdcc",
+  "url": "https://gpuopen.com/learn/genss-generative-supersampling-research",
+  "canonicalUrl": "https://gpuopen.com/learn/genss-generative-supersampling-research",
+  "sourceUrl": "https://gpuopen.com/feed",
+  "sourceName": "AMD GPUOpen",
+  "title": "GenSS: Generative supersampling for real-time path tracing",
+  "subtitle": "Read how GenSS, presented at SIGGRAPH Asia 2026, starts a generative model from the scene's geometry instead of noise and steers it with traced light to produce sharp path-traced frames from 0.25 samples per pixel.",
+  "imageUrl": "https://gpuopen.com/images/genss_blog_featured.CtdyIT8n.jpg",
+  "publishedAt": "2026-12-04T16:00:00.000Z",
+  "firstSeenAt": "2026-12-05T02:56:45.551Z",
+  "lastSeenAt": "2026-12-05T02:56:45.551Z"
+}
