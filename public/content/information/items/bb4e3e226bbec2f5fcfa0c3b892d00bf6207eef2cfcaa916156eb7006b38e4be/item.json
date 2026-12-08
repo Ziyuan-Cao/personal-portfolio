@@ -1,0 +1,14 @@
+{
+  "id": "8d660449-778d-4472-9471-ba4e2055f6c3",
+  "uid": "bb4e3e226bbec2f5fcfa0c3b892d00bf6207eef2cfcaa916156eb7006b38e4be",
+  "url": "https://gpuopen.com/learn/dags-generative-rendering-research",
+  "canonicalUrl": "https://gpuopen.com/learn/dags-generative-rendering-research",
+  "sourceUrl": "https://gpuopen.com/feed",
+  "sourceName": "AMD GPUOpen",
+  "title": "Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+  "subtitle": "Read how DAGS, presented at SIGGRAPH Asia 2026, turns a frozen image diffusion model into a controllable renderer, steering geometry and appearance independently to produce stable, high-fidelity frames from noisy path-traced input.",
+  "imageUrl": "https://gpuopen.com/images/dags_fig1_kitchen2_camera2.BAg_YAab.jpg",
+  "publishedAt": "2026-12-07T21:00:00.000Z",
+  "firstSeenAt": "2026-12-08T07:09:18.933Z",
+  "lastSeenAt": "2026-12-08T07:09:18.933Z"
+}
