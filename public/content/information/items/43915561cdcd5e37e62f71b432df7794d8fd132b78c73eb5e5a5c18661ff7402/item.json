@@ -1,0 +1,14 @@
+{
+  "id": "22e3707c-0177-4c6e-8e73-54904bf864c2",
+  "uid": "43915561cdcd5e37e62f71b432df7794d8fd132b78c73eb5e5a5c18661ff7402",
+  "url": "https://devblogs.microsoft.com/directx/directx-compute-graph-compiler26-and-plans-ahead",
+  "canonicalUrl": "https://devblogs.microsoft.com/directx/directx-compute-graph-compiler26-and-plans-ahead",
+  "sourceUrl": "https://devblogs.microsoft.com/directx/feed",
+  "sourceName": "DirectX",
+  "title": "DirectX Compute Graph Compiler (DXCGC) ’26",
+  "subtitle": "Additional Contributors: Sheil Kumar, Jeff Bloomfield, Murali Ambati What’s done, Current, and Future Quick Reminder: What is DXCGC? The DirectX Compute Graph Compiler (DXCGC) is an MLIR-based compiler and runtime architecture, tightly integrated with the DirectX platform, designed to optimize and execute complex machine learning workloads as graph-based computations. DXCGC optimizes a unified, hardware-independent intermediate […] The post DirectX Compute Graph Compiler (DXCGC) ’26 appeared first on DirectX Developer Blog.",
+  "imageUrl": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2026/11/compiler_challenge-scaled.webp",
+  "publishedAt": "2026-12-09T00:27:25.000Z",
+  "firstSeenAt": "2026-12-09T05:53:20.379Z",
+  "lastSeenAt": "2026-12-09T05:53:20.379Z"
+}

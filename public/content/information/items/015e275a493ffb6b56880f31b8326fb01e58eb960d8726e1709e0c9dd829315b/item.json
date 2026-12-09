@@ -6,9 +6,9 @@
   "sourceUrl": "https://blog.iclr.cc/feed",
   "sourceName": "ICLR",
   "title": "ICLR 2026 Response to Security Incident",
-  "subtitle": "This post is an update on a major security incident in the ICLR 2026 peer review process and our response. A quick overview of timeline and activities related to the security incident is as follows: On Nov 27, ICLR was notified of an OpenReview API exploit capable of leaking the otherwise anonymous names of authors, […]",
+  "subtitle": "This post is an update on a major security incident in the ICLR 2026 peer review process and our response. A quick overview of timeline and activities related to the security incident is as follows: [11/27/2025 10:09 am EST] The ICLR team was notified of a bug in OpenReview allowing reviewer/author/AC information to be leaked. […]",
   "imageUrl": null,
   "publishedAt": "2025-12-03T15:30:50.000Z",
   "firstSeenAt": "2026-08-19T21:21:30.739Z",
-  "lastSeenAt": "2026-08-19T21:21:30.739Z"
+  "lastSeenAt": "2026-12-09T05:53:13.417Z"
 }
