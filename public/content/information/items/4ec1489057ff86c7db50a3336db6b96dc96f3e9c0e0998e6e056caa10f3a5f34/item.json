@@ -6,9 +6,9 @@
   "sourceUrl": "https://research.adobe.com/news",
   "sourceName": "Adobe Research",
   "title": "COSAC at NeurIPS 2026 explores how AI teams learn to attribute success in sequence",
-  "subtitle": null,
+  "subtitle": "An Adobe Research paper at NeurIPS 2026 showcases a new, lightweight method that helps sequential AI agents understand their individual contributions to a shared goal, without slow simulations or complex critic networks.",
   "imageUrl": "https://research.adobe.com/wp-content/uploads/2026/12/COSAC-%C2%B7-NeurIPS-2026-thumbnail@2x.png",
   "publishedAt": "2026-12-03T00:00:00.000Z",
   "firstSeenAt": "2026-12-04T10:41:48.349Z",
-  "lastSeenAt": "2026-12-08T07:09:25.622Z"
+  "lastSeenAt": "2026-12-10T09:45:17.550Z"
 }

@@ -6,9 +6,9 @@
   "sourceUrl": "https://research.adobe.com/news",
   "sourceName": "Adobe Research",
   "title": "Making AI faster and more efficient at understanding high-resolution images: ViT-AdaLA at NeurIPS 2026",
-  "subtitle": null,
+  "subtitle": "A new training method called ViT-AdaLA, presented in an Adobe Research paper at NeurIPS 2026, allows advanced vision models to process large images twice as fast while cutting memory use by more than half.",
   "imageUrl": "https://research.adobe.com/wp-content/uploads/2026/12/4-%C2%B7-Three-stages-redrawn-from-Fig.-3@2x.png",
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "firstSeenAt": "2026-12-05T02:56:51.223Z",
-  "lastSeenAt": "2026-12-08T07:09:25.622Z"
+  "lastSeenAt": "2026-12-10T09:45:17.550Z"
 }

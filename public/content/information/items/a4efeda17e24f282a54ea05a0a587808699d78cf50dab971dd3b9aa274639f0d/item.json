@@ -1,0 +1,14 @@
+{
+  "id": "f80f43d8-45b8-4a98-a90c-9680862c33f3",
+  "uid": "a4efeda17e24f282a54ea05a0a587808699d78cf50dab971dd3b9aa274639f0d",
+  "url": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+  "canonicalUrl": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+  "sourceUrl": "https://www.unrealengine.com/rss?lang=en-US",
+  "sourceName": "Unreal",
+  "title": "How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+  "subtitle": "Seven days from branch cut to launch: a small team of engineers, each running a fleet of Claude Code agents, brought Unreal Engine 5.9 to the browser on desktop and iPhone. Here’s what worked and what we’d change.",
+  "imageUrl": null,
+  "publishedAt": "2026-12-09T00:00:00.000Z",
+  "firstSeenAt": "2026-12-10T09:44:32.452Z",
+  "lastSeenAt": "2026-12-10T09:44:32.452Z"
+}
