@@ -1,0 +1,14 @@
+{
+  "id": "6e664a6d-696d-4fc0-80f5-9e35564ee684",
+  "uid": "cbe4ccc5efa4c305bbc27bf96c9a1a9eb8f25a5d58c91591369a1a399ff75d7f",
+  "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research",
+  "canonicalUrl": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research",
+  "sourceUrl": "https://gpuopen.com/feed",
+  "sourceName": "AMD GPUOpen",
+  "title": "Anisotropic filtering for neural texture compression",
+  "subtitle": "Read how AF-NTC, presented at SIGGRAPH Asia 2026, brings anisotropic filtering to neural texture compression, using the size, shape and direction of each pixel's footprint to return one filtered, noise-free value per decode.",
+  "imageUrl": "https://gpuopen.com/images/af-ntc_blog_fig05_footprint.DCBBbSnw.png",
+  "publishedAt": "2026-12-10T17:00:00.000Z",
+  "firstSeenAt": "2026-12-11T10:56:40.298Z",
+  "lastSeenAt": "2026-12-11T10:56:40.298Z"
+}
