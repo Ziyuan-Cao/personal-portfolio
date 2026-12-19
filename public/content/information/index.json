@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:43:10.887Z",
+  "generatedAt": "2026-12-19T00:37:32.203Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -63,6 +63,11 @@
     }
   ],
   "items": [
+    "items/64434de1a6d9bb01a8b424ee42472e94c4ebf93e234ae8526908174ae1c9246c/item.json",
+    "items/b403fc536c880cd671575531298e7f0d794ddef4e4faad643260c840cf1b9248/item.json",
+    "items/50c6d5d6ec7af46e3098b462bcc6c7359601ce52424b031cb4c4a181794c27a7/item.json",
+    "items/acbbe5aad4dd43a2f0693b4755f9046e2bb751432cbf8b7db2f70c39b6dc8cbf/item.json",
+    "items/d24834aa264e3bf9881be9d193458dda97c89e9e825208ae33e2007119c3df56/item.json",
     "items/02956f5ec555842c21600c1e039fd83c96aef5ab0d8588c37340ad3e801bc248/item.json",
     "items/1aa1c419910d8eb459ea1f6eb8d46772e8e7d5e6018ef05914746d97736cdafc/item.json",
     "items/1f6d245d50cf5b9cf43a93abda1dea1b0902af6c68f5ced88cdd197c09fea595/item.json",
@@ -117,7 +122,6 @@
     "items/6b895a8431436e588ac25d3e9fc645b623d12260f73e3dc103bf6b578caf4deb/item.json",
     "items/4ec1489057ff86c7db50a3336db6b96dc96f3e9c0e0998e6e056caa10f3a5f34/item.json",
     "items/7a7ec3177fa904a9a8eb8c05348c717d7e3c89fea7fd937a90b610786a3910c4/item.json",
-    "items/9bdec543f40f30428dfea28bd37f29dde3fbb91660b27b97bc73b53a5d4cca60/item.json",
     "items/b42e38036a2322c3a7572c6279f98fd1beace9a0b9c97fd97d22eea0993dc454/item.json",
     "items/db495c944a54707e5dcbb20aa45ac01fcd57457c24a7bd61de50a731c578e644/item.json",
     "items/ead8cffacec8e8f3751d8646bdd4d25c497f538a343360cf98ba26a52ea6686c/item.json",
@@ -133,7 +137,6 @@
     "items/4203c81af099f0194d2c125c055398ab9955659d6a5232a48335a0e8441921d5/item.json",
     "items/c60f231fe6806b9f1b19fd08ec6c84422d4ade608cda44ff646d0d5ef5dfa139/item.json",
     "items/4867cfddb6e09d76938110cf083fd385bacb9be3ac709867c7eba32d740e6f38/item.json",
-    "items/97a3f3b07d3c4e3dee7f6d025aecbdf276c4505cce37d52116f73939b58225b3/item.json",
     "items/486bfda473b33abc3bf2aba83cb8345ae2d6938353e85acf29ecc4aad76b7356/item.json",
     "items/e42bee270527a927aa979f84276cb97594590eec21dadfdb1c9607906c636db7/item.json",
     "items/4b7c18d6e8e5ce951df7a169b8a5af3507f3bbe6028faf2a3f2ae64702ab7822/item.json",
@@ -141,7 +144,6 @@
     "items/3b1d54dd080f5f0d0eb0e703c82e311fa8c9100db0922a78c8820a1643b3905b/item.json",
     "items/010db4ad803bd4d4c0eb6116cc888ae8849aebef2dff914bbed9ac9a86207b50/item.json",
     "items/8f73affc929662a3f3b41733b14c93fe349e00783b43534f1df97dfb6582e575/item.json",
-    "items/3e64e64505bdd0a784e7c88f7684dfc730b48a4e3d44702c4009e96954358ef4/item.json",
     "items/3030c45b4d3fa0feee539cbcb830732d922722e1449b9881f8924b534c3ab5a6/item.json",
     "items/c49f7f64cf3045f8647d8db6348c986ec7cde50d5fb5b6f9642f95be7ff50dd1/item.json",
     "items/e1d485be0309a50123c7a180e94c0e96f9a60352e91c7ab48eb120bc5446a7e1/item.json",
@@ -179,8 +181,6 @@
     "items/49e1184edd7757f26db68d69eb65e432f16498f2a0cd9837cde2e9655501970b/item.json",
     "items/a5155d29147f3b6c07ce1ab92ba8ed8c0839b10eee80ab336dc13b27ee0d8780/item.json",
     "items/4bdb44c29bbf2da7501827f66c287e66fa39cd9c6f428433d120cb999a061344/item.json",
-    "items/76b8dc3e7306222c706269a0d96c4fc9050c2269f97a3273a4315c726b552b95/item.json",
-    "items/309d276efe733af0c67506281062a9718cb767d6b70844819e239f15177d17e7/item.json",
     "items/6d19e6489ef43b2a67a0b30509cc170748639c1045c57e8556a419ddad697eb5/item.json",
     "items/0f3331ede386cf4db385eeb2c5d7d6bc9b045d195b1b0403edb09f9db47fd19a/item.json",
     "items/bd21855bbc98d2688f33120297b72250db07d27fa0c6a4342fcf5b300df40757/item.json",
