@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:28:08.849Z",
+  "generatedAt": "2026-12-24T01:33:12.084Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -278,10 +278,31 @@
   ],
   "collection": {
     "attempted": 15,
-    "succeeded": 15,
-    "failed": 0,
-    "found": 212,
-    "inserted": 212,
-    "failures": []
+    "succeeded": 11,
+    "failed": 4,
+    "found": 172,
+    "inserted": 172,
+    "failures": [
+      {
+        "url": "https://blog.siggraph.org/feed",
+        "name": "ACM SIGGRAPH",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.neurips.cc/feed",
+        "name": "NeurIPS",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.icml.cc/feed",
+        "name": "ICML",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.iclr.cc/feed",
+        "name": "ICLR",
+        "error": "HTTP 403"
+      }
+    ]
   }
 }
