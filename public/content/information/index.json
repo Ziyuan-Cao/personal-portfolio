@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:45:53.124Z",
+  "generatedAt": "2026-12-30T01:55:23.511Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -63,6 +63,7 @@
     }
   ],
   "items": [
+    "items/12589103a37bb497f33976075039ec6f7b07966f89466f3c113a0b86dc7aba92/item.json",
     "items/0255467efc8bc3524736432604f79ec76564ab130cbbfd1c0cbf658100a2a9a5/item.json",
     "items/eaf870395ce08107b9f17941a1d6fee614792c45b9b4c3a4da10ff427476fc58/item.json",
     "items/322ac611eb81ea8b92b43ff12980101c6e640dd30fdc36dbbcd9006876d179c9/item.json",
@@ -144,7 +145,6 @@
     "items/03df63ce6a922f7cb16eb8bb348f3ea7c9489882111a9269394f577dd9dc5023/item.json",
     "items/4203c81af099f0194d2c125c055398ab9955659d6a5232a48335a0e8441921d5/item.json",
     "items/c60f231fe6806b9f1b19fd08ec6c84422d4ade608cda44ff646d0d5ef5dfa139/item.json",
-    "items/4867cfddb6e09d76938110cf083fd385bacb9be3ac709867c7eba32d740e6f38/item.json",
     "items/e42bee270527a927aa979f84276cb97594590eec21dadfdb1c9607906c636db7/item.json",
     "items/4b7c18d6e8e5ce951df7a169b8a5af3507f3bbe6028faf2a3f2ae64702ab7822/item.json",
     "items/88ed7cc1dd8a53f585bd41291cc09604566397516d4a1b186fa522c8a395c7ae/item.json",
@@ -278,10 +278,36 @@
   ],
   "collection": {
     "attempted": 15,
-    "succeeded": 15,
-    "failed": 0,
-    "found": 212,
-    "inserted": 212,
-    "failures": []
+    "succeeded": 10,
+    "failed": 5,
+    "found": 142,
+    "inserted": 142,
+    "failures": [
+      {
+        "url": "https://blogs.autodesk.com/media-and-entertainment/feed",
+        "name": "Autodesk",
+        "error": "This operation was aborted"
+      },
+      {
+        "url": "https://blog.siggraph.org/feed",
+        "name": "ACM SIGGRAPH",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.neurips.cc/feed",
+        "name": "NeurIPS",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.icml.cc/feed",
+        "name": "ICML",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.iclr.cc/feed",
+        "name": "ICLR",
+        "error": "HTTP 403"
+      }
+    ]
   }
 }
