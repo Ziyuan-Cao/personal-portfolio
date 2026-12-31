@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:55:23.511Z",
+  "generatedAt": "2026-12-31T01:45:20.190Z",
   "sources": [
     {
       "url": "https://www.unrealengine.com/rss?lang=en-US",
@@ -63,6 +63,8 @@
     }
   ],
   "items": [
+    "items/00532d578e6a0c1698c7e3733c7421043c00ee4ce3e74589a03217be1f3706ae/item.json",
+    "items/ffcfce5bf3bc58cc93d06030f8ebc97b81469ec0ea5b7780c34f676c10a2fe30/item.json",
     "items/12589103a37bb497f33976075039ec6f7b07966f89466f3c113a0b86dc7aba92/item.json",
     "items/0255467efc8bc3524736432604f79ec76564ab130cbbfd1c0cbf658100a2a9a5/item.json",
     "items/eaf870395ce08107b9f17941a1d6fee614792c45b9b4c3a4da10ff427476fc58/item.json",
@@ -144,7 +146,6 @@
     "items/4d3e067e5b7054c50c15ddf5659eb82cf8f5594889cf2ac155999d6098977618/item.json",
     "items/03df63ce6a922f7cb16eb8bb348f3ea7c9489882111a9269394f577dd9dc5023/item.json",
     "items/4203c81af099f0194d2c125c055398ab9955659d6a5232a48335a0e8441921d5/item.json",
-    "items/c60f231fe6806b9f1b19fd08ec6c84422d4ade608cda44ff646d0d5ef5dfa139/item.json",
     "items/e42bee270527a927aa979f84276cb97594590eec21dadfdb1c9607906c636db7/item.json",
     "items/4b7c18d6e8e5ce951df7a169b8a5af3507f3bbe6028faf2a3f2ae64702ab7822/item.json",
     "items/88ed7cc1dd8a53f585bd41291cc09604566397516d4a1b186fa522c8a395c7ae/item.json",
@@ -180,7 +181,6 @@
     "items/6dc3bd09a412e06159b42050741f105a2a27610bd7fc12adc6b739bafaf9f98a/item.json",
     "items/0a1989be13280b3a4fd4e02841d775cf9ae13d4ff73bedd03759b6264210c458/item.json",
     "items/6b19c4e5891377efbf2c32396b090facace7a7d4f4cd201c1696a7a8297c3af6/item.json",
-    "items/2180631f8c0c7c3de72160dbb00b6cc51d13c8a4a235605f6fdf4a1b904d853d/item.json",
     "items/49e1184edd7757f26db68d69eb65e432f16498f2a0cd9837cde2e9655501970b/item.json",
     "items/a5155d29147f3b6c07ce1ab92ba8ed8c0839b10eee80ab336dc13b27ee0d8780/item.json",
     "items/4bdb44c29bbf2da7501827f66c287e66fa39cd9c6f428433d120cb999a061344/item.json",
@@ -278,36 +278,10 @@
   ],
   "collection": {
     "attempted": 15,
-    "succeeded": 10,
-    "failed": 5,
-    "found": 142,
-    "inserted": 142,
-    "failures": [
-      {
-        "url": "https://blogs.autodesk.com/media-and-entertainment/feed",
-        "name": "Autodesk",
-        "error": "This operation was aborted"
-      },
-      {
-        "url": "https://blog.siggraph.org/feed",
-        "name": "ACM SIGGRAPH",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.neurips.cc/feed",
-        "name": "NeurIPS",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.icml.cc/feed",
-        "name": "ICML",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://blog.iclr.cc/feed",
-        "name": "ICLR",
-        "error": "HTTP 403"
-      }
-    ]
+    "succeeded": 15,
+    "failed": 0,
+    "found": 212,
+    "inserted": 212,
+    "failures": []
   }
 }
